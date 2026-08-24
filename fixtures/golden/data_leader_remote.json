@@ -1,0 +1,8 @@
+{
+  "expect": {
+    "function_family": "data",
+    "seniority_band": "director",
+    "country": "SG"
+  },
+  "plausible_companies": ["GitLab", "Databricks", "ClickHouse"]
+}

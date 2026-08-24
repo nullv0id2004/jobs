@@ -1,0 +1,54 @@
+MARCUS ELLENBOGEN
+Senior Counsel — Fintech Product & Regulatory
+San Francisco, California, USA | marcus.ellenbogen@example.com | +1 (415) 555-0126
+
+SUMMARY
+Product and regulatory lawyer with 11 years advising financial technology businesses,
+in-house for the last seven. I sit with product and engineering teams and turn regulatory
+constraints into shippable requirements: money transmission, lending, card programs,
+crypto custody, consumer disclosures. Deep individual contributor — I advise executives
+and regulators directly rather than managing a team, and I like it that way.
+
+EXPERIENCE
+
+Solstice Ledger Inc. — San Francisco, CA, USA
+Senior Counsel, Product & Regulatory | October 2021 – Present
+- Lead counsel for the payments and custody product lines of a digital-asset platform
+  with 4M retail customers; primary legal advisor to two GMs and their product teams.
+- Advised the build-out of a state-by-state money transmitter licensing program (41
+  licenses); designed the product gating logic that lets features launch per state as
+  licenses land.
+- Negotiated the platform's sponsor-bank and card-program agreements (two issuing banks,
+  one network); cut time-to-signature on program amendments from months to weeks with a
+  pre-agreed change framework.
+- Responded to state and federal regulatory examinations and inquiries; drafted responses
+  on custody segregation, disclosures and marketing claims with zero enforcement actions.
+- Built the product-counseling intake process used across legal: risk-tiered review SLAs
+  that cleared 85% of product questions inside three business days.
+
+Verratek Financial — San Francisco, CA, USA
+Product Counsel | June 2018 – September 2021
+- First product lawyer at a consumer-lending startup; covered TILA, ECOA, FCRA, UDAAP,
+  state licensing and collections compliance for three lending products.
+- Drafted and maintained all consumer-facing agreements and disclosure flows; partnered
+  with design on adverse-action and pricing disclosures that survived two state exams.
+- Managed outside counsel spend (USD 1.2M/yr) across licensing and litigation.
+
+Hollis, Fenwright & Marsh LLP — New York, NY, USA
+Associate, Financial Services Regulatory | September 2014 – May 2018
+- Advised bank and fintech clients on payments regulation, BSA/AML programs and fintech
+  partnership structures; seconded for six months to a global payments client.
+
+SKILLS
+Money transmission and state licensing, consumer credit regulation (TILA, ECOA, FCRA,
+UDAAP), digital-asset custody and securities-law perimeter analysis, bank partnership
+and card-program agreements, regulatory examinations and responses, privacy basics
+(GLBA, CCPA), commercial negotiation, product counseling at engineering pace
+
+EDUCATION & ADMISSIONS
+J.D. — Marbury University School of Law, 2014
+B.A. Political Science — Ellsworth College, 2011
+Admitted: California, New York
+
+LOCATION PREFERENCES
+San Francisco Bay Area, USA. Hybrid preferred; open to remote-within-US.

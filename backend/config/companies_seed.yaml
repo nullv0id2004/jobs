@@ -1,0 +1,71 @@
+# Seed companies (blueprint §6.4, expanded).
+# Every token below was verified live against its board API on 2026-08-24
+# with a non-empty job list. Re-verify on seed: a 404 means the company
+# migrated ATS platforms — disable rather than guess.
+companies:
+  # --- Greenhouse ---
+  - {name: project44,              slug: project44,      platform: greenhouse, token: project44}
+  - {name: Point72,                slug: point72,        platform: greenhouse, token: point72}
+  - {name: Sumo Logic,             slug: sumologic,      platform: greenhouse, token: sumologic}
+  - {name: Postman,                slug: postman,        platform: greenhouse, token: postman}
+  - {name: OPSWAT,                 slug: opswat,         platform: greenhouse, token: opswat}
+  - {name: DevRev,                 slug: devrev,         platform: greenhouse, token: devrev}
+  - {name: MongoDB,                slug: mongodb,        platform: greenhouse, token: mongodb}
+  - {name: Telnyx,                 slug: telnyx,         platform: greenhouse, token: telnyx54}
+  - {name: Enterpret,              slug: enterpret,      platform: greenhouse, token: enterpret}
+  - {name: Affirm,                 slug: affirm,         platform: greenhouse, token: affirm}
+  - {name: Airtable,               slug: airtable,       platform: greenhouse, token: airtable}
+  - {name: Anthropic,              slug: anthropic,      platform: greenhouse, token: anthropic}
+  - {name: Asana,                  slug: asana,          platform: greenhouse, token: asana}
+  - {name: Brex,                   slug: brex,           platform: greenhouse, token: brex}
+  - {name: Calendly,               slug: calendly,       platform: greenhouse, token: calendly}
+  - {name: Carta,                  slug: carta,          platform: greenhouse, token: carta}
+  - {name: Checkr,                 slug: checkr,         platform: greenhouse, token: checkr}
+  - {name: ClickHouse,             slug: clickhouse,     platform: greenhouse, token: clickhouse}
+  - {name: Cloudflare,             slug: cloudflare,     platform: greenhouse, token: cloudflare}
+  - {name: Coinbase,               slug: coinbase,       platform: greenhouse, token: coinbase}
+  - {name: Databricks,             slug: databricks,     platform: greenhouse, token: databricks}
+  - {name: Datadog,                slug: datadog,        platform: greenhouse, token: datadog}
+  - {name: Dropbox,                slug: dropbox,        platform: greenhouse, token: dropbox}
+  - {name: Duolingo,               slug: duolingo,       platform: greenhouse, token: duolingo}
+  - {name: Elastic,                slug: elastic,        platform: greenhouse, token: elastic}
+  - {name: Figma,                  slug: figma,          platform: greenhouse, token: figma}
+  - {name: Flexport,               slug: flexport,       platform: greenhouse, token: flexport}
+  - {name: GitLab,                 slug: gitlab,         platform: greenhouse, token: gitlab}
+  - {name: Grafana Labs,           slug: grafanalabs,    platform: greenhouse, token: grafanalabs}
+  - {name: Groww,                  slug: groww,          platform: greenhouse, token: groww}
+  - {name: Gusto,                  slug: gusto,          platform: greenhouse, token: gusto}
+  - {name: Instacart,              slug: instacart,      platform: greenhouse, token: instacart}
+  - {name: Lyft,                   slug: lyft,           platform: greenhouse, token: lyft}
+  - {name: Neo4j,                  slug: neo4j,          platform: greenhouse, token: neo4j}
+  - {name: PhonePe,                slug: phonepe,        platform: greenhouse, token: phonepe}
+  - {name: Robinhood,              slug: robinhood,      platform: greenhouse, token: robinhood}
+  - {name: Samsara,                slug: samsara,        platform: greenhouse, token: samsara}
+  - {name: Scale AI,               slug: scaleai,        platform: greenhouse, token: scaleai}
+  - {name: Stripe,                 slug: stripe,         platform: greenhouse, token: stripe}
+  - {name: Temporal Technologies,  slug: temporal,       platform: greenhouse, token: temporaltechnologies}
+  - {name: Twilio,                 slug: twilio,         platform: greenhouse, token: twilio}
+  - {name: Vercel,                 slug: vercel,         platform: greenhouse, token: vercel}
+  - {name: Webflow,                slug: webflow,        platform: greenhouse, token: webflow}
+  # --- Lever ---
+  - {name: Level AI,               slug: levelai,        platform: lever, token: levelai}
+  - {name: Sprinto,                slug: sprinto,        platform: lever, token: Sprinto}
+  - {name: Dun & Bradstreet,       slug: dnb,            platform: lever, token: dnb}
+  - {name: Paytm,                  slug: paytm,          platform: lever, token: paytm}
+  - {name: Ajax Systems,           slug: ajax,           platform: lever, token: ajax}
+  - {name: Palantir,               slug: palantir,       platform: lever, token: palantir}
+  - {name: Spotify,                slug: spotify,        platform: lever, token: spotify}
+  - {name: Zoox,                   slug: zoox,           platform: lever, token: zoox}
+  # --- Ashby ---
+  - {name: Astronomer,             slug: astronomer,     platform: ashby, token: astronomer}
+  - {name: Cursor,                 slug: cursor,         platform: ashby, token: cursor}
+  - {name: Linear,                 slug: linear,         platform: ashby, token: linear}
+  - {name: Modal,                  slug: modal,          platform: ashby, token: modal}
+  - {name: Notion,                 slug: notion,         platform: ashby, token: notion}
+  - {name: OpenAI,                 slug: openai,         platform: ashby, token: openai}
+  - {name: PostHog,                slug: posthog,        platform: ashby, token: posthog}
+  - {name: Ramp,                   slug: ramp,           platform: ashby, token: ramp}
+  - {name: Replit,                 slug: replit,         platform: ashby, token: replit}
+  - {name: Sierra,                 slug: sierra,         platform: ashby, token: sierra}
+  - {name: Supabase,               slug: supabase,       platform: ashby, token: supabase}
+  - {name: Vanta,                  slug: vanta,          platform: ashby, token: vanta}

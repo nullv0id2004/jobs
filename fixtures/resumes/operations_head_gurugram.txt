@@ -1,0 +1,55 @@
+VIKRAM AHLUWALIA
+Head of Operations — E-commerce Fulfilment
+Gurugram, India | vikram.ahluwalia@example.com | +91 99100 22334
+
+SUMMARY
+Operations leader with 14 years scaling fulfilment, last-mile and supply-chain networks
+for Indian consumer internet companies. I have run networks of 30+ fulfilment centres and
+12,000 delivery partners, owned P&L lines worth INR 600 crore in annual cost, and shipped
+peak seasons (three festive sales) without an SLA collapse. Progressed from city launcher
+to national operations head; comfortable in the warehouse at 6am and in the board review
+at 6pm.
+
+EXPERIENCE
+
+Jhelum Trade Networks — Gurugram, India
+Head of Operations | June 2021 – Present
+- Lead national fulfilment and last-mile operations for a quick-commerce grocery platform:
+  34 fulfilment centres, 9 cities, ~12,000 delivery partners; report to the COO with six
+  direct reports (regional ops directors and central planning).
+- Own the fulfilment cost P&L (INR 610 crore/yr); reduced cost-per-order 17% over two
+  years through batching-algorithm changes with product, dark-store slotting redesign and
+  a renegotiated 3PL mix.
+- Held 10-minute-delivery SLA above 92% through three festive peaks with 3.5x order
+  spikes; built the surge-capacity playbook (partner incentives, temp FC activation).
+- Cut delivery-partner monthly churn from 21% to 12% via an earnings-floor pilot and
+  restructured incentive tiers.
+- Stood up the central S&OP process linking demand forecasts, procurement and store
+  capacity; forecast-to-actual gap on peak days now under 8%.
+
+Kestrelline Supply Networks — Bengaluru, India
+Director, Regional Operations (South) | April 2017 – May 2021
+- Ran four states of e-commerce logistics: 11 hubs, 3,800 field staff; grew daily shipment
+  volume from 90K to 410K while improving on-time delivery from 87% to 96%.
+- Launched 2 automated sortation hubs (capex INR 48 crore) on time and 6% under budget.
+- Built the region's leadership bench: 9 of 14 hub managers promoted internally.
+
+Aravali Cart Commerce — New Delhi, India
+City Operations Manager, then Senior Manager, Operations | May 2012 – March 2017
+- Launched marketplace fulfilment in Delhi NCR from zero: hired the first 300-person
+  warehouse team, set pick-pack-ship SOPs, hit 99.2% inventory accuracy in year one.
+- Ran seller onboarding operations for 5,000 sellers, cutting activation time from 12 days
+  to 3.
+
+SKILLS
+Network design and capacity planning, last-mile and dark-store operations, S&OP, P&L and
+cost-per-order ownership, 3PL contracting and vendor management, warehouse automation,
+lean/kaizen and SLA management, workforce planning and incentive design, SQL and
+spreadsheet modelling for ops analytics, incident and peak-season command
+
+EDUCATION
+MBA (Operations) — Sarvagya Institute of Management, Ghaziabad, 2012
+B.Tech Mechanical Engineering — Doon Valley Engineering College, Dehradun, 2009
+
+LOCATION PREFERENCES
+Gurugram / Delhi NCR, India. Extensive travel across network cities is expected and fine.

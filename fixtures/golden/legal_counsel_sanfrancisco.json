@@ -1,0 +1,8 @@
+{
+  "expect": {
+    "function_family": "legal",
+    "seniority_band": "senior_ic",
+    "country": "US"
+  },
+  "plausible_companies": ["Coinbase", "Stripe", "Robinhood"]
+}

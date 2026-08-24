@@ -1,0 +1,57 @@
+FREYA ALDRIDGE
+Demand Generation Lead — B2B SaaS
+London, United Kingdom | freya.aldridge@example.com | +44 7700 900312
+
+SUMMARY
+B2B SaaS marketer with 9 years across demand generation, product marketing and growth,
+currently leading demand gen for a developer-tools company selling into EMEA and North
+America. I run the pipeline number end to end — paid, lifecycle, webinars, field — and I
+am fluent enough in the product to write the landing page myself. Happier owning a
+pipeline target than a brand deck.
+
+EXPERIENCE
+
+Quillhaven Software — London, UK
+Demand Generation Lead | September 2022 – Present
+- Lead demand generation for a developer-focused API security platform (ARR ~USD 28M);
+  own the sourced-pipeline target (USD 41M FY2025, attained 107%).
+- Manage a team of three (paid, lifecycle, events) and a USD 2.4M annual programme
+  budget; report to the VP Marketing.
+- Rebuilt paid acquisition around technical content and interactive product tours; cut
+  blended CAC 31% while growing SQLs 2.2x year over year.
+- Launched a PLG-to-sales motion with product and sales ops: usage-based scoring routes
+  self-serve signups to sales, now sourcing 24% of new-business pipeline.
+- Run the EMEA field programme: 14 developer-conference sponsorships and 6 owned
+  roundtables a year, with per-event pipeline tracking that killed a third of the legacy
+  event calendar.
+
+Bramblewick Technologies — London, UK
+Senior Growth Marketing Manager | January 2019 – August 2022
+- Owned acquisition and activation for a workflow-automation SaaS (SMB and mid-market);
+  grew trial starts from 3K to 19K/month across paid search, content SEO and partnerships.
+- Built the marketing-attribution stack (GA4, server-side tagging, dbt models into the
+  warehouse) that finance actually signed off on for CAC reporting.
+- Ran 40+ landing-page and onboarding experiments; activation rate up 9 points.
+
+Osprey & Vale Agency — Manchester, UK
+Digital Marketing Executive, then Account Manager | June 2016 – December 2018
+- Managed paid and SEO programmes for 12 B2B technology clients; grew retained billings
+  on my accounts by 60%.
+
+SKILLS
+Demand generation strategy, pipeline modelling and forecasting, paid search and paid
+social (Google Ads, LinkedIn), lifecycle and marketing automation (HubSpot, Marketo),
+ABM (6sense), SEO and technical content, webinar and field marketing, attribution and
+analytics (GA4, SQL, Looker), developer marketing, copywriting, small-team management
+
+HIGHLIGHTS
+- Quillhaven's FY2025 marketing-sourced pipeline attainment (107%) was the company's
+  first year over target; the board pack now uses my pipeline-coverage model.
+- Wrote the team's experiment-review ritual: every campaign ships with a hypothesis,
+  a kill threshold and a two-paragraph retro, which halved zombie campaigns.
+
+EDUCATION
+B.A. (Hons) English Literature — University of Wexmoor, 2016
+
+LOCATION PREFERENCES
+London, UK (hybrid). Open to remote-within-UK or EMEA-remote roles.

@@ -1,0 +1,18 @@
+{
+  "name": "resume-to-roles",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "setup": "cd backend && uv sync && cd ../frontend && npm install",
+    "seed": "cd backend && uv sync && uv run python scripts/seed.py",
+    "ingest": "cd backend && uv run python scripts/ingest.py",
+    "backend": "cd backend && uv run uvicorn app.main:app --port ${BACKEND_PORT:-8010}",
+    "frontend": "cd frontend && BACKEND_URL=http://localhost:${BACKEND_PORT:-8010} npm run dev",
+    "dev": "concurrently -n api,web \"npm run backend\" \"npm run frontend\"",
+    "fixtures": "cd backend && uv run python scripts/fixture_run.py",
+    "test": "cd backend && uv run pytest -q"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}

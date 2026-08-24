@@ -1,0 +1,12 @@
+{
+  "expect": {
+    "function_family": "operations",
+    "seniority_band": "director",
+    "country": "IN"
+  },
+  "plausible_companies": [
+    "Databricks",
+    "Elastic",
+    "Stripe"
+  ]
+}

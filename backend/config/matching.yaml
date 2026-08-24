@@ -1,0 +1,32 @@
+# Matching pipeline parameters (blueprint §11).
+retrieval:
+  top_k: 50
+  # Absolute floor; below it return fewer and say so. Tuned against the first
+  # real voyage-3 corpus (2026-08-24): genuine same-function matches score
+  # 0.45-0.55 cosine, cross-function noise ~0.40. Blueprint's 0.55 starting
+  # value sat above the whole range and returned nothing.
+  similarity_floor: 0.45
+  function_family_boost: 0.05 # ranking boost (added to similarity) when family matches; never a filter
+
+rerank:
+  return_count: 35            # over-fetch: liveness runs after ranking and drops a few
+  display_max: 30
+  min_display: 20             # return fewer than this rather than padding — no filler
+  card_description_chars: 300
+
+liveness:
+  board_cache_ttl_seconds: 10800   # 3h in-process cache of board responses
+  closure_phrases:                 # fallback body check when board lookup unavailable
+    - "no longer open"
+    - "no longer accepting applications"
+    - "position has been filled"
+    - "job is no longer available"
+    - "posting has closed"
+
+resume:
+  max_file_mb: 10
+  max_pages: 10
+  min_extracted_chars: 400    # under this = scanned image; reject with guidance
+
+session:
+  ttl_hours: 24

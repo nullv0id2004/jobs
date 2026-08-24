@@ -1,0 +1,33 @@
+# Nightly ingestion (blueprint §12.1, §15.1 scheduling option A).
+# Runs one full ingestion pass against the seeded companies at 03:30 UTC.
+# Requires repository secrets: DATABASE_URL, OPENAI_API_KEY, VOYAGE_API_KEY.
+name: Nightly ingest
+
+on:
+  schedule:
+    - cron: "30 3 * * *" # 03:30 UTC nightly
+  workflow_dispatch: {} # manual runs for testing
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    # ~60 board fetches plus scoring/embedding deltas; well under this on a normal night.
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      # uv provisions Python 3.12 and installs backend deps from uv.lock on first `uv run`.
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run nightly ingestion
+        run: npm run ingest
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          VOYAGE_API_KEY: ${{ secrets.VOYAGE_API_KEY }}

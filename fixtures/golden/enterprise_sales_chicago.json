@@ -1,0 +1,8 @@
+{
+  "expect": {
+    "function_family": "sales",
+    "seniority_band": "director",
+    "country": "US"
+  },
+  "plausible_companies": ["MongoDB", "Datadog", "Samsara"]
+}

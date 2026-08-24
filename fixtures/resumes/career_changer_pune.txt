@@ -1,0 +1,59 @@
+RUKMINI BHOSALE
+Senior Data Analyst
+Pune, India | rukmini.bhosale@example.com | +91 98600 77812
+
+SUMMARY
+Twelve years of working life in two halves: eight years teaching senior-secondary
+mathematics and statistics, and the last four as a data analyst in fintech after a
+deliberate retraining in 2022. The teaching years are not filler — they are why my
+dashboards get used and my findings get understood by non-technical stakeholders. Now a
+senior analyst owning credit-portfolio reporting end to end. Looking for a senior
+analytics role where explaining the "so what" matters as much as the SQL.
+
+EXPERIENCE
+
+Tulsi Bridge Capital — Pune, India
+Senior Data Analyst, Credit Portfolio | January 2025 – Present
+- Own portfolio-risk reporting for a lending book of INR 900 crore: vintage curves,
+  roll-rate and collections dashboards used in the monthly risk committee.
+- Rebuilt the collections-effectiveness analysis, identifying a dialler-timing change
+  that lifted right-party contact rates 14%; adopted as standard across three products.
+- Partner with the credit-policy team on cutoff analyses for score-based approvals;
+  drafted the analysis template now required for all policy-change proposals.
+- Mentor two junior analysts on SQL style, chart design and stakeholder write-ups.
+
+Tulsi Bridge Capital — Pune, India
+Data Analyst | August 2022 – December 2024
+- First analytics hire in the collections function; built its reporting layer from raw
+  loan-management-system extracts (SQL, Python, Metabase).
+- Automated the weekly agency-performance pack, saving roughly 20 hours of manual
+  spreadsheet work per week and eliminating recurring copy-paste errors.
+- Completed the company's credit-risk analytics rotation program alongside the role.
+
+CAREER TRANSITION — 2022
+- Eight-month structured retraining while teaching: statistics refresher, SQL, Python
+  (pandas), and a capstone analysing public lending data; certificate program at the
+  Deccan Institute of Applied Analytics, Pune.
+
+Vidyanchal Junior College — Pune, India
+Lecturer in Mathematics & Statistics (Senior Secondary) | June 2014 – July 2022
+- Taught mathematics and statistics to classes of 60–80 students preparing for board
+  examinations; consistently among the highest student-rated faculty.
+- Coordinated the statistics curriculum across four faculty members for six years;
+  introduced spreadsheet-based data projects into the statistics syllabus.
+- Ran the annual inter-college mathematics olympiad (1,200 participants) including
+  registration data management and results analysis — my first real dataset.
+
+SKILLS
+SQL (Postgres, MySQL), Python (pandas, matplotlib), Metabase and Power BI, Excel at an
+unreasonable level, credit-risk and collections analytics (vintages, roll rates, cutoff
+analysis), A/B test readouts, stakeholder communication, documentation and training,
+curriculum and workshop design
+
+EDUCATION
+Certificate in Applied Data Analytics — Deccan Institute of Applied Analytics, Pune, 2022
+M.Sc. Mathematics — Wardha Hill University, 2014
+B.Sc. Mathematics — Wardha Hill University, 2012
+
+LOCATION PREFERENCES
+Pune, India. Open to hybrid Pune or remote-within-India roles.

@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+/* ————— Design tokens ————————————————————————————————————————————————
+   "Verification ledger": cool green-tinted paper, near-black ink, and a
+   single deep viridian accent — the colour of a role that is verified open.
+   Mono is the voice of system facts (scores, dates, step numerals). */
+
+@theme {
+  --color-ground: #edf0ea;
+  --color-panel: #fbfcf9;
+  --color-ink: #1b2721;
+  --color-ink-soft: #55655c;
+  --color-ink-faint: #8b988f;
+  --color-line: #d4dbd2;
+  --color-line-strong: #aab6ab;
+  --color-accent: #146b45;
+  --color-accent-deep: #0b4b2f;
+  --color-accent-wash: #e0ede4;
+  --color-caution: #8a5a12;
+  --color-caution-wash: #f5ecd9;
+  --color-danger: #a73a22;
+  --color-danger-wash: #f7e8e2;
+
+  --text-hero: clamp(2.35rem, 5.5vw, 3.6rem);
+  --text-hero--line-height: 1.05;
+  --text-hero--letter-spacing: -0.02em;
+
+  --shadow-card: 0 1px 2px rgb(27 39 33 / 0.05), 0 8px 24px rgb(27 39 33 / 0.06);
+}
+
+@theme inline {
+  --font-display: var(--font-bricolage), "Avenir Next Condensed", "Arial Narrow",
+    sans-serif;
+  --font-body: var(--font-spline), "Segoe UI", system-ui, sans-serif;
+  --font-mono: var(--font-spline-mono), ui-monospace, "SFMono-Regular", Menlo,
+    monospace;
+}
+
+/* ————— Base ————————————————————————————————————————————————————————— */
+
+body {
+  background-color: var(--color-ground);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 0.9375rem; /* 15px body — the type scale's anchor */
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Utility voice: small mono caps used for labels, steps, and system facts. */
+.sysline {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* ————— Motion (respects reduced-motion) ————————————————————————————— */
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes pulse-dot {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.35;
+    }
+  }
+
+  .anim-rise {
+    animation: rise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: calc(var(--stagger, 0) * 70ms);
+  }
+
+  .anim-pulse {
+    animation: pulse-dot 1.4s ease-in-out infinite;
+  }
+}

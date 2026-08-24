@@ -1,0 +1,8 @@
+{
+  "expect": {
+    "function_family": "finance",
+    "seniority_band": "director",
+    "country": "IN"
+  },
+  "plausible_companies": ["Paytm", "PhonePe", "Groww"]
+}

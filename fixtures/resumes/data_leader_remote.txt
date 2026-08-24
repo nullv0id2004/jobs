@@ -1,0 +1,55 @@
+MIREILLE TAN
+Director of Data Science & Analytics
+Singapore, Singapore (fully remote since 2020) | mireille.tan@example.com | +65 8123 4567
+
+SUMMARY
+Data leader with 14 years across analytics, machine learning and data platform teams, the
+last six in remote-first organisations. I run distributed teams spanning Singapore, India
+and Europe, and I care about the unglamorous parts: metric definitions people trust,
+experiment discipline, and a warehouse that does not lie. Hands-on enough to review SQL
+and model evaluation choices; senior enough to set a two-year data strategy and defend a
+headcount plan to a CFO.
+
+EXPERIENCE
+
+Halcyon Grid Analytics — Remote (headquartered Singapore)
+Director of Data Science & Analytics | January 2021 – Present
+- Built the data organisation from 4 to 23 people (analytics engineering, DS, ML platform,
+  experimentation) across five time zones; direct manager to four leads.
+- Own the company-wide metrics layer and experimentation platform; migrated 300+ dashboards
+  onto a governed semantic layer, retiring 60% as duplicates and cutting weekly ad-hoc
+  metric disputes to near zero.
+- Shipped a churn-propensity programme with the CRM team that lifted save-offer acceptance
+  by 18%; personally reviewed the uplift-modelling methodology and holdout design.
+- Set and defend an annual data budget of USD 3.1M covering warehouse, tooling and vendor
+  contracts; renegotiated the warehouse commitment for a 22% saving.
+
+Nordwind Retail Group — Singapore
+Head of Analytics, APAC | August 2016 – December 2020
+- Led a 9-person analytics team supporting merchandising, supply chain and e-commerce
+  across six APAC markets; moved the team from report-factory to embedded-partner model.
+- Delivered a demand-forecasting system (gradient-boosted models, later a lightweight
+  hierarchical approach that beat it) reducing stockouts 12% in pilot categories.
+- Drove the migration from on-premise SQL Server to a cloud warehouse; owned the vendor
+  evaluation, data-contract design and the 14-month cutover plan.
+
+Perlvane Financial — Singapore
+Senior Data Analyst, then Analytics Manager | May 2012 – July 2016
+- Started as the second analyst; promoted to manage a team of five.
+- Built credit-risk reporting and regulator-facing data pipelines under MAS reporting
+  requirements; zero late submissions across four years.
+
+SKILLS
+Leadership: org design, hiring loops, roadmap and budget ownership, exec communication
+Technical: SQL, Python (pandas, scikit-learn), dbt, Airflow, Snowflake and BigQuery,
+experiment design and causal inference, ML model review, data governance
+Ways of working: remote-first management, async decision docs, distributed on-call for
+data quality
+
+EDUCATION
+M.Sc. Statistics — Kellard University, Melbourne, 2011
+B.Sc. Applied Mathematics — Kellard University, Melbourne, 2009
+
+LOCATION PREFERENCES
+Based in Singapore (SG). Remote-first by strong preference; comfortable with APAC and
+EMEA-overlap working hours. Open to occasional travel for offsites.

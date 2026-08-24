@@ -1,0 +1,12 @@
+{
+  "expect": {
+    "function_family": "data",
+    "seniority_band": "senior_ic",
+    "country": "IN"
+  },
+  "plausible_companies": [
+    "MongoDB",
+    "Paytm",
+    "Databricks"
+  ]
+}

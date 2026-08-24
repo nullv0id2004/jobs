@@ -1,0 +1,76 @@
+# Seniority scoring config (blueprint §8). Editable without a code change.
+weights:
+  explicit_years_high: 5          # explicit_min_years >= 7
+  explicit_years_wide_band: 3     # explicit_min_years 5-6 AND explicit_max_years >= 10
+  title_executive: 5              # Chief / VP / SVP / Head of / Partner / Principal / Distinguished / Fellow
+  title_director_staff: 4         # Director / Staff / Senior Staff / Lead / Senior Manager
+  title_senior_unqualified: 1     # Senior / Manager, unqualified
+  scope_language: 3               # any pattern in scope_patterns matches
+  management_verbs: 2             # management verbs on direct reports
+  senior_compensation: 2          # published comp at/above senior band for the country
+
+hard_disqualifiers:
+  junior_title: true              # Associate / Junior / Graduate / Intern / Trainee / Apprentice
+  low_explicit_years: true        # explicit_min_years < 5 with no wide band
+
+thresholds:
+  senior_high: 8                  # score >= 8  -> SENIOR_EXPLICIT / SENIOR_INFERRED_HIGH
+  senior_medium: 4                # score 4-7   -> SENIOR_INFERRED_MEDIUM
+  # score < senior_medium         -> SENIOR_UNCLEAR
+
+title_keywords:
+  executive:
+    - chief
+    - vp
+    - svp
+    - evp
+    - "vice president"
+    - "head of"
+    - partner
+    - principal
+    - distinguished
+    - fellow
+  director_staff:
+    - director
+    - "senior staff"
+    - staff
+    - lead
+    - "senior manager"
+  senior_unqualified:
+    - senior
+    - manager
+  junior:
+    - associate
+    - junior
+    - graduate
+    - intern
+    - internship
+    - trainee
+    - apprentice
+    - "entry level"
+    - "new grad"
+
+# Senior compensation floors by country (annual, local currency).
+# Conservative on purpose; only used for a +2 signal.
+senior_comp_floor:
+  US: 180000
+  IN: 5000000
+  GB: 110000
+  DE: 110000
+  CA: 160000
+
+scope_patterns:
+  - 'own(s|ing)? the (P&L|budget|roadmap|strategy)'
+  - 'lead(s|ing)? (a|the) team'
+  - 'manage(s|ing)? (a|the) team of \d+'
+  - '\d+\+? direct reports'
+  - 'report(s|ing)? (directly )?to the (CEO|CTO|CFO|COO|VP|Chief)'
+  - 'set(s|ting)? (the )?(strategy|direction|vision) for'
+  - '(build|scale|grow) (and lead )?(a|the) (team|function|practice)'
+  - 'end-to-end ownership of'
+  - 'mentor(s|ing)? (junior|other) (engineers|managers|team members)'
+
+management_verb_patterns:
+  - '(hire|recruit|grow|coach|develop) (and (manage|mentor) )?(your|the|a) (team|reports)'
+  - 'performance (reviews|management) for'
+  - '(managing|leading) \d+\+? (engineers|people|reports|team members)'

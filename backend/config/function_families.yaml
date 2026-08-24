@@ -1,0 +1,103 @@
+# Function family keyword map (blueprint §7.1).
+# Applied to title_normalized, first match in listed order wins.
+# Multi-word phrases checked before single words; residue goes to nightly
+# batched LLM classification; still-unknown stays null.
+families:
+  data:
+    - data scientist
+    - data engineer
+    - machine learning
+    - ml engineer
+    - data analyst
+    - analytics engineer
+    - analytics
+    - business intelligence
+    - data platform
+    - ai researcher
+    - research scientist
+    - applied scientist
+    - data science
+  engineering:
+    - software engineer
+    - engineer
+    - developer
+    - architect
+    - sre
+    - devops
+    - site reliability
+    - infrastructure
+    - security engineer
+    - qa
+    - quality assurance
+    - technology
+    - technical lead
+    - cto
+  product:
+    - product manager
+    - product management
+    - product owner
+    - product designer
+    - ux
+    - ui designer
+    - design lead
+    - designer
+    - product
+  sales:
+    - account executive
+    - sales
+    - business development
+    - account manager
+    - solutions engineer
+    - sales engineer
+    - customer success
+    - revenue
+    - partnerships
+    - gtm
+  marketing:
+    - marketing
+    - growth
+    - brand
+    - content
+    - communications
+    - demand generation
+    - seo
+    - social media
+  finance:
+    - finance
+    - financial
+    - accounting
+    - accountant
+    - controller
+    - treasury
+    - fp&a
+    - tax
+    - audit
+    - investor relations
+    - cfo
+  operations:
+    - operations
+    - supply chain
+    - logistics
+    - procurement
+    - program manager
+    - project manager
+    - chief of staff
+    - strategy
+    - business operations
+    - bizops
+  legal:
+    - legal
+    - counsel
+    - attorney
+    - lawyer
+    - compliance
+    - paralegal
+  hr:
+    - people
+    - human resources
+    - hr
+    - talent
+    - recruiter
+    - recruiting
+    - compensation
+    - benefits

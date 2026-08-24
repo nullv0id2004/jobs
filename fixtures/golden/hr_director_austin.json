@@ -1,0 +1,12 @@
+{
+  "expect": {
+    "function_family": "hr",
+    "seniority_band": "director",
+    "country": "US"
+  },
+  "plausible_companies": [
+    "Lyft",
+    "MongoDB",
+    "Flexport"
+  ]
+}

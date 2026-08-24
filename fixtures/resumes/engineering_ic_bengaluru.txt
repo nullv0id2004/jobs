@@ -1,0 +1,58 @@
+ARJUN MELKOTE
+Staff Software Engineer — Distributed Systems
+Bengaluru, India | arjun.melkote@example.com | +91 98450 11223
+
+SUMMARY
+Backend engineer with 11 years of experience building high-throughput payments and
+commerce platforms. Deep in distributed systems: event-driven architectures, exactly-once
+payment ledgers, and multi-region Postgres. Comfortable owning a service end to end, from
+design review through on-call. Individual contributor by choice; I mentor, I do not manage.
+
+EXPERIENCE
+
+Torvane Systems Pvt Ltd — Bengaluru, India
+Staff Software Engineer, Payments Platform | March 2022 – Present
+- Technical lead (IC) for the core ledger service processing 40M transactions/day across
+  UPI, cards and net-banking rails; sustained p99 write latency under 45ms.
+- Designed and drove the migration from a single-region Postgres cluster to a
+  three-region active-passive topology with logical replication; cut failover RTO from
+  40 minutes to under 4.
+- Introduced an idempotency-key protocol adopted by 14 internal services, eliminating a
+  class of duplicate-settlement incidents that had cost roughly INR 30 lakh per quarter.
+- Mentor five senior engineers through design reviews and a fortnightly architecture
+  forum; author of the internal "ledger correctness" invariants doc.
+
+Klystra Technologies — Bengaluru, India
+Senior Software Engineer, Order Management | June 2018 – February 2022
+- Built the order-orchestration service (Go, Kafka, Postgres) for a B2B commerce platform
+  serving 2,000 enterprise buyers; scaled it from 50K to 1.2M orders/day.
+- Led the strangler-pattern decomposition of a Java monolith into six services with zero
+  order-loss cutover; wrote the consistency test harness still used by the team.
+- Cut infrastructure spend 28% by moving batch reconciliation jobs to spot instances with
+  checkpointed resumption.
+
+BlueFern Commerce — Chennai, India
+Software Engineer | July 2015 – May 2018
+- Developed inventory-sync and catalogue APIs (Java, Spring, MySQL) for a marketplace with
+  8,000 sellers; on-call rotation for a 99.9% SLA tier.
+- Built a rate-limited webhook delivery system with dead-letter replay, reducing
+  seller-facing sync failures by 70%.
+
+SKILLS
+Languages: Go, Java, Python, SQL
+Infrastructure: Kafka, Postgres, Redis, Kubernetes, AWS (EKS, RDS, SQS), Terraform
+Practices: event sourcing, idempotency and exactly-once semantics, distributed tracing
+(OpenTelemetry), load testing (k6), incident command
+
+SELECTED TALKS & WRITING
+- "Exactly-once is a ledger property, not a queue property" — talk at a Bengaluru
+  distributed-systems meetup, 2024 (450 attendees).
+- Internal engineering blog series on idempotency patterns, adopted as onboarding
+  reading for new platform engineers.
+
+EDUCATION
+B.E. Computer Science and Engineering — Nachiketa Institute of Technology, Chennai, 2015
+
+LOCATION PREFERENCES
+Based in Bengaluru, India. Open to hybrid roles in Bengaluru or fully remote roles within
+India-friendly time zones.

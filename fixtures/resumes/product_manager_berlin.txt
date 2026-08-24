@@ -1,0 +1,59 @@
+TOBIAS KRANNERT
+Lead Product Manager — Developer Platforms
+Berlin, Germany | tobias.krannert@example.com | +49 151 2345 6789
+
+SUMMARY
+Product manager with 10 years in B2B and developer-facing products, currently leading the
+platform product area at an infrastructure-software company. I have shipped APIs,
+dashboards and billing systems used by tens of thousands of developers, and I write the
+PRDs, the SQL and occasionally the internal tooling myself. Strongest in ambiguous
+zero-to-one areas that need both technical depth and commercial judgement.
+
+EXPERIENCE
+
+Fernwald Systems GmbH — Berlin, Germany
+Lead Product Manager, Developer Platform | May 2022 – Present
+- Lead the platform product area (API gateway, auth, billing, developer console) across
+  three squads; set the area strategy and roadmap, and mentor two product managers.
+- Shipped usage-based billing v2 — metering pipeline, pricing simulator, invoice
+  transparency UI — lifting net revenue retention from 104% to 117% in four quarters.
+- Drove the public API v3 programme: deprecation policy, migration tooling and SDK
+  regeneration; 91% of active integrations migrated within six months with churn under 1%.
+- Introduced quarterly "state of the platform" reviews with engineering leadership,
+  tying reliability investment to renewal risk; unlocked funding for a 6-engineer
+  reliability squad.
+
+Steinbach Digital — Berlin, Germany
+Senior Product Manager, Integrations | March 2018 – April 2022
+- Owned the integrations marketplace of a mid-market CRM (140+ connectors); grew
+  integration attach rate from 31% to 58% of paying accounts, the strongest retention
+  lever in the product.
+- Launched the partner developer programme: public API, app review process, revenue
+  share; 400+ published apps by 2022.
+- Ran discovery and delivery with two squads; introduced opportunity-solution-tree
+  discovery practice later adopted org-wide.
+
+Hollerbeck Media — Hamburg, Germany
+Product Manager, then Junior Product Manager | August 2015 – February 2018
+- Managed the subscription paywall and checkout of a digital news product (600K
+  subscribers); A/B-tested price points and trial lengths, +14% conversion to paid.
+
+SKILLS
+Product strategy and roadmapping, platform and API product management, usage-based
+pricing and billing, developer experience, discovery (continuous interviewing,
+opportunity solution trees), delivery with agile squads, SQL and product analytics
+(Amplitude, Metabase), experiment design, stakeholder and executive communication,
+mentoring PMs. Working languages: German (native), English (fluent).
+
+ADDITIONAL
+- Mentor in a Berlin product-management community; ran a 2025 workshop series on
+  pricing and packaging for infrastructure products.
+- Co-authored Fernwald's public API design guidelines, referenced by three partner
+  companies in their own integration docs.
+
+EDUCATION
+M.Sc. Business Informatics — Technische Hochschule Arnsfelde, 2015
+B.Sc. Computer Science — Universität Brelingen, 2013
+
+LOCATION PREFERENCES
+Berlin, Germany (hybrid preferred). Open to remote roles within EU time zones.

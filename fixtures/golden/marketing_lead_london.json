@@ -1,0 +1,12 @@
+{
+  "expect": {
+    "function_family": "marketing",
+    "seniority_band": "manager",
+    "country": "GB"
+  },
+  "plausible_companies": [
+    "Dropbox",
+    "Datadog",
+    "Spotify"
+  ]
+}

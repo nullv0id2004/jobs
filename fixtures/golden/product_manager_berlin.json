@@ -1,0 +1,11 @@
+{
+  "expect": {
+    "function_family": "product",
+    "seniority_band": "lead",
+    "country": "DE"
+  },
+  "plausible_companies": [
+    "Databricks",
+    "Supabase"
+  ]
+}
